@@ -1,0 +1,36 @@
+{
+  "name": "der-monozukurist/php-dev-toolkit",
+  "description": "Dev Toolkit for building PHP projects with TDD, BDD, CI, and more.",
+  "license": "proprietary",
+  "require": {
+    "php": "^8.4",
+    "ext-json": "*",
+    "der-monozukurist/phpspec-coverage-test": "dev-main",
+    "fakerphp/faker": "^v1.24",
+    "imbo/behat-api-extension": "^6.0",
+    "joshtronic/php-loremipsum": "^2.1",
+    "mikey179/vfsstream": "^1.6",
+    "phing/phing": "^3.1",
+    "phpmd/phpmd": "^2.15",
+    "phpro/grumphp": "^2.15",
+    "phpunit/phpunit": "^11.5",
+    "squizlabs/php_codesniffer": "^4.0",
+    "symfony/var-dumper": "^7.3",
+    "vimeo/psalm": "^6.13"
+  },
+  "autoload": {
+    "psr-4": {
+      "DerMonozukurist\\PhpDevToolkit\\": "src"
+    }
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true,
+    "bin-dir": "bin",
+    "allow-plugins": {
+      "phing/phing-composer-configurator": false,
+      "phpro/grumphp": false
+    }
+  },
+  "minimum-stability": "stable"
+}

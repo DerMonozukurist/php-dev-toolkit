@@ -1,0 +1,6 @@
+/bin/
+/coverage/
+/vendor/
+/.idea/
+/*.yaml
+/composer.lock
